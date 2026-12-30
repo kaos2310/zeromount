@@ -15,7 +15,7 @@ anyhow = "= 1.0.101"
 thiserror = "= 2.0.18"
 libc = "= 0.2.180"
 rand = "= 0.8.5"
-zip = { version = "= 8.1.0", default-features = false, features = ["deflate"] }
+zip = { version = "= 9.10.1", default-features = false, features = ["deflate"] }
 resetprop = { path = "external/resetprop-rs/crates/resetprop" }
 
 [dev-dependencies]
